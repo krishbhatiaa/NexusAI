@@ -1,0 +1,46 @@
+version: '3.9'
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: nexusai-postgres
+    environment:
+      POSTGRES_DB: nexusai
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: mumbai
+    ports: [ "5432:5432" ]
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-scripts:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U nexusai" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: nexusai-redis
+    command: redis-server --requirepass nexusai
+    ports: [ "6379:6379" ]
+    volumes: [ redis_data:/data ]
+    healthcheck:
+      test: [ "CMD", "redis-cli", "-a", "nexusai", "ping" ]
+      interval: 10s
+
+  rabbitmq:
+    image: rabbitmq:3-management-alpine
+    container_name: nexusai-rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    ports: [ "5672:5672", "15672:15672" ]
+    volumes: [ rabbitmq_data:/var/lib/rabbitmq ]
+
+volumes:
+  postgres_data:
+  redis_data:
+  rabbitmq_data:
+
+networks:
+  default:
+    name: nexusai-network

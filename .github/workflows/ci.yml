@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+env:
+  DB_URL: jdbc:postgresql://localhost:5432/nexusai_test
+  DB_USER: nexusai
+  DB_PASSWORD: nexusai
+  JWT_SECRET: ${{ secrets.JWT_SECRET || 'ci-test-secret-256-bits-minimum-placeholder-value' }}
+  SPRING_PROFILES_ACTIVE: test
+
+jobs:
+  backend-test:
+    name: Backend – Test & Build
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: nexusai_test
+          POSTGRES_USER: nexusai
+          POSTGRES_PASSWORD: nexusai
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s --health-timeout 5s --health-retries 5
+        ports:
+          - 5432:5432
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: maven
+
+      - name: Run tests
+        working-directory: backend
+        run: mvn clean test
+
+      - name: Build JAR
+        working-directory: backend
+        run: mvn clean package -DskipTests
+
+  frontend-test:
+    name: Frontend – Type Check & Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install dependencies
+        working-directory: frontend
+        run: npm ci
+
+      - name: Type check
+        working-directory: frontend
+        run: npm run type-check
+
+      - name: Build
+        working-directory: frontend
+        run: npm run build

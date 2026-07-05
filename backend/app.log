@@ -1,0 +1,90 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.nexusai:nexusai-backend >---------------------
+[INFO] Building nexusai-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.3.0:run (default-cli) > test-compile @ nexusai-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ nexusai-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ nexusai-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ nexusai-backend ---
+[INFO] Copying 0 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ nexusai-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.3.0:run (default-cli) < test-compile @ nexusai-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.3.0:run (default-cli) @ nexusai-backend ---
+[INFO] Attaching agents: []
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.0)
+
+2026-07-05T11:05:08.027+05:30  INFO 10072 --- [nexusai-backend] [           main] com.nexusai.NexusAiApplication           : Starting NexusAiApplication using Java 21.0.10 with PID 10072 (C:\Users\Admin\Desktop\files\nexusai-full-platform\nexusai-full\backend\target\classes started by Admin in C:\Users\Admin\Desktop\files\nexusai-full-platform\nexusai-full\backend)
+2026-07-05T11:05:08.032+05:30  INFO 10072 --- [nexusai-backend] [           main] com.nexusai.NexusAiApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-07-05T11:05:12.194+05:30  INFO 10072 --- [nexusai-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-07-05T11:05:12.201+05:30  INFO 10072 --- [nexusai-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-05T11:05:12.854+05:30  INFO 10072 --- [nexusai-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 636 ms. Found 6 JPA repository interfaces.
+2026-07-05T11:05:12.901+05:30  INFO 10072 --- [nexusai-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-07-05T11:05:12.905+05:30  INFO 10072 --- [nexusai-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-07-05T11:05:13.010+05:30  INFO 10072 --- [nexusai-backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.nexusai.domain.repository.DirectoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-07-05T11:05:13.015+05:30  INFO 10072 --- [nexusai-backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.nexusai.domain.repository.RefreshTokenRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-07-05T11:05:13.016+05:30  INFO 10072 --- [nexusai-backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.nexusai.domain.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-07-05T11:05:13.017+05:30  INFO 10072 --- [nexusai-backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.nexusai.domain.repository.WorkflowExecutionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-07-05T11:05:13.017+05:30  INFO 10072 --- [nexusai-backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.nexusai.domain.repository.WorkflowRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-07-05T11:05:13.017+05:30  INFO 10072 --- [nexusai-backend] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.nexusai.domain.repository.WorkspaceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-07-05T11:05:13.018+05:30  INFO 10072 --- [nexusai-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 0 Redis repository interfaces.
+2026-07-05T11:05:15.808+05:30  INFO 10072 --- [nexusai-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-07-05T11:05:15.852+05:30  INFO 10072 --- [nexusai-backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-05T11:05:15.852+05:30  INFO 10072 --- [nexusai-backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-07-05T11:05:16.038+05:30  INFO 10072 --- [nexusai-backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-07-05T11:05:16.040+05:30  INFO 10072 --- [nexusai-backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 7809 ms
+2026-07-05T11:05:16.903+05:30  INFO 10072 --- [nexusai-backend] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-05T11:05:17.082+05:30  INFO 10072 --- [nexusai-backend] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-07-05T11:05:17.196+05:30  INFO 10072 --- [nexusai-backend] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-05T11:05:17.988+05:30  INFO 10072 --- [nexusai-backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-05T11:05:18.075+05:30  INFO 10072 --- [nexusai-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-05T11:05:19.366+05:30  INFO 10072 --- [nexusai-backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@68b3979d
+2026-07-05T11:05:19.371+05:30  INFO 10072 --- [nexusai-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-05T11:05:19.605+05:30  WARN 10072 --- [nexusai-backend] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-05T11:05:23.703+05:30  INFO 10072 --- [nexusai-backend] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-05T11:05:24.912+05:30  INFO 10072 --- [nexusai-backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-05T11:05:27.818+05:30  WARN 10072 --- [nexusai-backend] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-05T11:05:27.928+05:30  WARN 10072 --- [nexusai-backend] [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 29939a23-3fe1-4ab9-870d-7547a6bbdd56
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-07-05T11:05:27.953+05:30  INFO 10072 --- [nexusai-backend] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-07-05T11:05:32.740+05:30  INFO 10072 --- [nexusai-backend] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-07-05T11:05:33.332+05:30  INFO 10072 --- [nexusai-backend] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@793af433, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@644a12be, org.springframework.security.web.context.SecurityContextHolderFilter@42d039ef, org.springframework.security.web.header.HeaderWriterFilter@119b837, org.springframework.web.filter.CorsFilter@7e34570, org.springframework.security.web.authentication.logout.LogoutFilter@5434de8, com.nexusai.infrastructure.security.JwtAuthenticationFilter@9063080, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@b09df69, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@337f6716, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@274010fe, org.springframework.security.web.session.SessionManagementFilter@50cdaf32, org.springframework.security.web.access.ExceptionTranslationFilter@6f3cf9ac, org.springframework.security.web.access.intercept.AuthorizationFilter@58965e17]
+2026-07-05T11:05:36.668+05:30  INFO 10072 --- [nexusai-backend] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-05T11:05:37.832+05:30  INFO 10072 --- [nexusai-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/api'
+2026-07-05T11:05:37.860+05:30  INFO 10072 --- [nexusai-backend] [           main] com.nexusai.NexusAiApplication           : Started NexusAiApplication in 31.335 seconds (process running for 32.834)
+2026-07-05T11:10:55.891+05:30  INFO 10072 --- [nexusai-backend] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-05T11:10:55.928+05:30  INFO 10072 --- [nexusai-backend] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-05T11:10:56.233+05:30  INFO 10072 --- [nexusai-backend] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 297 ms
+2026-07-05T11:10:59.140+05:30  INFO 10072 --- [nexusai-backend] [nio-8081-exec-1] c.n.a.usecase.auth.LoginUserUseCase      : User logged in: krish.bhatia.00000@gmail.com
+2026-07-05T11:13:08.748+05:30  INFO 10072 --- [nexusai-backend] [nio-8081-exec-2] c.n.a.usecase.auth.LoginUserUseCase      : User logged in: krish.bhatia.00000@gmail.com
+2026-07-05T11:13:22.828+05:30  INFO 10072 --- [nexusai-backend] [io-8081-exec-10] c.n.a.u.workflow.ExecuteWorkflowUseCase  : Execution started: 4b97ac2b-2710-4bed-babb-97d00c019108 for workflow: 44017951-8fb8-48ac-9200-ae8d5d4772ae
+2026-07-05T11:14:52.337+05:30  INFO 10072 --- [nexusai-backend] [nio-8081-exec-4] c.n.a.u.workflow.ExecuteWorkflowUseCase  : Execution started: 1defbffc-1e22-44fa-b3f9-0fe9bb257ce7 for workflow: 35aa9074-a1ed-4785-a533-767e7dd4cb38
+2026-07-05T11:14:52.672+05:30  WARN 10072 --- [nexusai-backend] [nio-8081-exec-5] PageModule$PlainPageSerializationWarning : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-07-05T11:15:22.964+05:30  INFO 10072 --- [nexusai-backend] [nio-8081-exec-7] c.n.a.u.workflow.ExecuteWorkflowUseCase  : Execution started: ac7d1883-caa4-4c4a-a405-ebde1f1fa1dc for workflow: 35aa9074-a1ed-4785-a533-767e7dd4cb38
